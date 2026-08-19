@@ -1,0 +1,8 @@
+{
+  "name": "pipedream-klinky",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Staging repo for Klinky Pipedream components",
+  "license": "MIT",
+  "homepage": "https://klinky.io/integrations/pipedream"
+}
